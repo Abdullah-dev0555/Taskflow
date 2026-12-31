@@ -115,17 +115,6 @@ You can log in using one of the demo accounts above or register a new account.
 
 Add screenshots of your actual application to the `screenshots` folder.
 
-**Login Page**
-
-![Login Page](screenshots/login.png)
-
-**Dashboard**
-
-![Dashboard](screenshots/dashboard.png)
-
-**Task List**
-
-![Task List](screenshots/task-list.png)
 
 ## Database Structure
 
